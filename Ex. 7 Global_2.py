@@ -1,3 +1,5 @@
+import math
+import random
 
 nome = input("Introduza o seu nome: ")
 numero = input("Introduza o seu número de aluno: ")
@@ -76,8 +78,6 @@ print("\nTrabalho realizado por:", nome, "-", numero)
 
 #====
 
-import random
-
 # 1. Definir as funções antes de serem chamadas no menu
 def apresentar_classificacoes(lista_notas):
     print("\n--- Classificações ---")
@@ -86,8 +86,10 @@ def apresentar_classificacoes(lista_notas):
 
 def executar_matematica():
     print("\n--- Matemática ---")
-    # Coloca aqui a lógica da opção 2
-    print("Funcionalidade de matemática em construção.")
+    n = float(input("Introduza um número: "))
+    print(f"Raiz quadrada: {math.sqrt(n):.2f}")
+    print(f"Potência: {math.pow(n,2):.2f}")
+    print(f"Valor de pi: {math.pi:.2f}")
 
 # 2. Inicializar a lista e gerar as 10 notas
 notas=[]
@@ -112,4 +114,3 @@ while opcao != "0":
         print("Até a próxima!")
     else:
         print("Opção inválida.")
-
